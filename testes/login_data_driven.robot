@@ -20,5 +20,5 @@ Login Deve Falhar Com
     Input Text         id:username    ${usuario}
     Input Password     id:password    ${senha}
     Click Button       css:button[type="submit"]
-    Page Should Contain    ${mensagem}
+    Wait Until Page Contains    ${mensagem}
     [Teardown]    Close Browser
