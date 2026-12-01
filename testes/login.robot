@@ -16,7 +16,7 @@ Login com credenciais validas
     Input Text         id:username    ${USUARIO}
     Input Password     id:password    ${SENHA}
     Click Button       css:button[type="submit"]
-    Page Should Contain    You logged into a secure area!
+    Wait Until Page Contains    You logged into a secure area!
 
 Login com senha invalida
     [Tags]    web
@@ -24,4 +24,4 @@ Login com senha invalida
     Input Text         id:username    ${USUARIO}
     Input Password     id:password    senhaerrada
     Click Button       css:button[type="submit"]
-    Page Should Contain    Your password is invalid!
+    Wait Until Page Contains    Your password is invalid!
